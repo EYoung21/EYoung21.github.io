@@ -85,8 +85,8 @@
         <div class="hero-main">
             <h1>Eli Young</h1>
             <p class="lede">I research how to teach and assess programming with AI.</p>
-            <p>I graduated from Swarthmore College in 2026 with a B.A. in computer science. I work in human-computer interaction and computing education with <a href="http://michaelwehar.com/">Michael Wehar</a> and Andy Luu, and I co-founded <a href="https://algoarena.net">AlgoArena</a>, a coding platform for practice, classes, and hiring.</p>
-            <p>I also did machine learning research with <a href="https://gabehope.github.io/">Gabriel Hope</a> at Swarthmore and in <a href="https://grainger.illinois.edu/about/directory/faculty/mkamruz1">Mohammed Kamruzzaman</a>&rsquo;s lab at the University of Illinois.</p>
+            <p>I graduated from Swarthmore College in 2026 with a B.A. in computer science. With <a href="http://michaelwehar.com/">Michael Wehar</a>, a computer science professor at Haverford College, and Andy Luu, I have co-authored four peer-reviewed papers on AI-assisted programming and computing education. Andy and I co-founded <a href="https://algoarena.net">AlgoArena</a>, a coding platform for practice, classes, and hiring, and I built much of the AI coding assessment my research uses.</p>
+            <p>I also did machine learning research. In summer 2025, as an NSF REU fellow in <a href="https://grainger.illinois.edu/about/directory/faculty/mkamruz1">Mohammed Kamruzzaman</a>&rsquo;s lab at the University of Illinois, I predicted egg viability and chick sex from hyperspectral images. In my senior year at Swarthmore, I worked with <a href="https://gabehope.github.io/">Gabriel Hope</a> to classify insect feeding behavior from electrical recordings.</p>
         </div>
     </header>
 
@@ -94,12 +94,11 @@
 
     <section id="research">
         <h2>Research</h2>
-        <p>Many CS classes either forbid AI or pretend it doesn&rsquo;t exist, and test suites check the final code without showing how it was written or whether its author understood it. My research asks how to teach students to build with AI, whether skill with AI can be measured from the way a person works, and whether a model can learn to do that scoring reliably.</p>
-        <p><strong>Assessment.</strong> We proposed a framework that scores a recorded programming session on five competencies: how the student breaks down the problem, plans, prompts, checks the model&rsquo;s output, and steers an agent that goes wrong. It is a proposal, not yet a validated instrument. To make validation possible, I built much of AlgoArena&rsquo;s assessment environment, an editor where the model can change files and run commands, and where every prompt, edit, test run, and diff review is saved as a replayable trace.</p>
-        <p><strong>Teaching.</strong> We wrote an open curriculum for building software by directing a model: writing a specification, supervising coding agents, and checking what they produce. We are expanding it into a free textbook, <a href="https://algoarena.net/textbook"><cite>Vibecoding: Introduction to Applied AI</cite></a>.</p>
-        <p><strong>Practice in class.</strong> AlgoArena Classroom runs live quizzes in CS courses. Students predict a program&rsquo;s output, give an algorithm&rsquo;s running time, write code that is graded against test cases, or draw a data structure. Michael Wehar piloted it in his Competitive Coding Algorithms course (CS 283) at Bryn Mawr College in spring 2026. From June to November 2026, four outside hosts ran eight live quizzes with three or more participants, the largest with seventeen. The pilot was too small to show an effect on learning, so a full course evaluation comes next.</p>
-        <p>From here I want to work with faculty to try this teaching in courses they already teach, compare human graders with automated scoring, and train models to score past sessions reliably.</p>
-        <p class="note">Before this I worked on applied machine learning. As an NSF REU fellow in Mohammed Kamruzzaman&rsquo;s lab at the University of Illinois, mentored by Marcus da Silva Ferreira, I predicted egg viability and chick sex from daily hyperspectral images of incubating eggs, reaching 93.8% viability accuracy by day four with all model fitting kept inside the validation folds. I&rsquo;m writing the manuscript as first author. At Swarthmore, advised by Gabriel Hope, I classified insect feeding behavior from electrical recordings for a USDA ARS project.</p>
+        <p>Students now build software with AI, but test suites still check only the final code. They do not show how it was written or whether its author understood it. My research asks how to teach students to build with AI, whether skill with AI can be measured from the way a person works, and whether a model can learn to do that scoring reliably.</p>
+        <p><strong>Assessment.</strong> We proposed a framework that scores a recorded programming session on five competencies: breaking down the problem, planning, prompting, checking the model&rsquo;s output, and steering an agent that goes wrong. It has not been validated yet. To make that possible, I built much of AlgoArena&rsquo;s assessment environment, which saves every prompt, edit, test run, and diff review as a replayable trace.</p>
+        <p><strong>Teaching.</strong> We wrote an open curriculum for building software by directing a model: writing a specification, supervising coding agents, and checking what they produce. A free textbook based on it, <a href="https://algoarena.net/textbook"><cite>Vibecoding: Introduction to Applied AI</cite></a>, is in progress.</p>
+        <p><strong>Practice in class.</strong> AlgoArena Classroom runs live quizzes in CS courses, where students predict a program&rsquo;s output, give an algorithm&rsquo;s running time, write code graded against test cases, or draw a data structure. Michael Wehar piloted it in his Competitive Coding Algorithms course (CS 283) at Bryn Mawr College in spring 2026. From June to November 2026, four outside hosts ran eight live quizzes with three or more participants. The pilot was too small to show an effect on learning.</p>
+        <p>Next, I want to work with faculty to try this teaching in courses they already teach, compare human graders with automated scoring, and train models to score past sessions reliably. Students are forming their habits with AI right now, and I would rather help them form good ones than fix bad ones later.</p>
     </section>
 
     <section id="publications">
@@ -150,7 +149,7 @@
 
         <article class="project">
             <a class="project-shot" href="https://algoarena.net" tabindex="-1">
-                <img src="imgs/projects/algoarena-assessment.webp" width="1000" height="525" alt="An AlgoArena AI coding assessment: a running preview of the candidate&rsquo;s app beside the coding agent&rsquo;s chat, which shows the lines it changed and a summary of its fix." loading="lazy" decoding="async">
+                <img src="imgs/projects/algoarena-report.webp" width="1000" height="525" alt="An AlgoArena assessment report for a test account: scores on problem solving, planning, prompting, verification, and agentic workflow, the lowest-scored prompts, suggested follow-up questions, and a replay link for each question." loading="lazy" decoding="async">
             </a>
             <div>
                 <h3><a href="https://algoarena.net">AlgoArena</a></h3>
@@ -202,9 +201,9 @@
         <h2>Experience</h2>
         <ul class="dated">
             <li><span class="when">2025–now</span><div><strong>AlgoArena</strong>, co-founder and CEO.</div></li>
-            <li><span class="when">2025–now</span><div><strong>myOrbit</strong> (Calibrr LLC), contract software engineer. Cut client API calls by about 75% by fixing rate-limit handling, and built notification and moderation features on AWS.</div></li>
+            <li><span class="when">2025–2026</span><div><strong>myOrbit</strong> (Calibrr LLC), contract software engineer. Cut client API calls by about 75% by fixing rate-limit handling, and built notification and moderation features on AWS.</div></li>
             <li><span class="when">2025–2026</span><div><strong>Swarthmore College</strong>, applied machine learning researcher, advised by Gabriel Hope, with USDA ARS, Auburn University, and Harvey Mudd College.</div></li>
-            <li><span class="when">2025</span><div><strong>University of Illinois Urbana-Champaign</strong>, NSF REU fellow at the Center for Digital Agriculture.</div></li>
+            <li><span class="when">2025</span><div><strong>University of Illinois Urbana-Champaign</strong>, NSF REU fellow at the Center for Digital Agriculture. Predicted egg viability from hyperspectral images with 93.8% accuracy by day four.</div></li>
             <li><span class="when">2024–2025</span><div><strong>Torchman IP</strong>, software engineering intern. Built a pipeline that reads patent office actions with OCR and an LLM, packaged as a Windows app the firm&rsquo;s legal staff run themselves.</div></li>
         </ul>
         <h4>Education</h4>
@@ -228,7 +227,7 @@
     </main>
 
     <footer>
-        <p><a href="mailto:eliyoung4now@gmail.com">eliyoung4now@gmail.com</a>. Updated November 2026.</p>
+        <p><a href="mailto:eliyoung4now@gmail.com">eliyoung4now@gmail.com</a>. Updated December 2026.</p>
         <p>The old animated version of this site, with music, lives at <a href="/play/">/play</a>. My GitHub contributions as a 3D skyline are at <a href="/skyline/">/skyline</a>.</p>
     </footer>
 
