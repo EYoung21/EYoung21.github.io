@@ -99,10 +99,11 @@
 
     <section id="research">
         <h2>Research</h2>
-        <p>In 2024, while I was training for the ICPC regional contest, models started solving the same problems in minutes, and I could no longer say what my practice was for. My courses mostly treated the tools as something to police, so I learned to use them by trial and error, usually alone. I want to be the teacher I did not have.</p>
-        <p>To teach this openly, we need a way to tell whether someone is good at it. With Michael Wehar and Andy Luu, I proposed <a href="https://doi.org/10.1145/3795860.3846260">a framework</a> for scoring a recording of someone programming with a model: how they break down the problem, plan, prompt, check the output, and steer an agent that goes wrong. It is still a proposal. I wrote much of the AlgoArena editor that records those sessions so that we can find out whether the scores mean anything.</p>
-        <p>The three of us also wrote <a href="https://doi.org/10.1145/3795860.3846244">a curriculum</a>, which we are expanding into <a href="https://algoarena.net/textbook">a free textbook</a>, and built a live quiz system that works like Kahoot for CS classes. Michael tried it in his algorithms course at Bryn Mawr in April 2026. Five of the seven students called it fun and useful for reviewing lectures, and within days we added the custom test cases they asked for. Seven students can&rsquo;t show whether it helps anyone learn, so I want to run it through a full course next.</p>
-        <p>In a PhD, I would start by having two people grade the same sessions to see whether they agree with each other and with the framework. If they do, I want to train models to do that grading.</p>
+        <p>I stopped knowing what my practice was for in 2024, when I was training for the ICPC regional contest and models began solving the same problems in minutes. My courses mostly treated these tools as something to police, so I learned to use them by trial and error, usually alone. I would like to teach other people to use them well, especially people with no technical training who can now build software that was out of reach for them a few years ago.</p>
+        <p>A test suite grades the final code and says nothing about how it was produced or whether its author understood it. Andy Luu, Michael Wehar, and I <a href="https://doi.org/10.1145/3795860.3846260">proposed a framework</a> that scores a recording of a programming session on how the student breaks down the problem, plans, prompts, checks the model&rsquo;s output, and steers an agent that goes wrong. I wrote much of the editor on AlgoArena that makes those recordings, which we need before we can test whether the framework works.</p>
+        <p>The three of us also wrote <a href="https://doi.org/10.1145/3795860.3846244">a curriculum</a> for building software this way and are expanding it into <a href="https://algoarena.net/textbook">a free textbook</a>.</p>
+        <p>For CS classes, we built a live quiz system similar to Kahoot where students can write code, predict a program&rsquo;s output, work out an algorithm&rsquo;s running time, or draw a data structure. Michael piloted it with seven students in his algorithms course at Bryn Mawr in April 2026. Five of them called it fun and useful for reviewing lectures, and the custom test cases they asked for were in the product within days. We want to evaluate it over a full course next, because seven students are too few to show an effect on learning.</p>
+        <p>In a PhD, I would start by having two people grade the same sessions without seeing the framework, then check whether they agree with each other and with its scores. If they do, I would train models to do the grading, which takes too long by hand to use in a real class.</p>
     </section>
 
     <section id="publications">
@@ -160,7 +161,7 @@
                 <h3><img class="logo" src="imgs/logos/algoarena.webp" width="32" height="32" alt=""><a href="https://algoarena.net">AlgoArena</a></h3>
                 <p class="meta">Co-founder and CEO · 2025 to present</p>
                 <p class="stack">Next.js · TypeScript · Firebase · AWS Bedrock</p>
-                <p>A coding platform for practice, classes, and hiring. It runs live 1v1 matches, the classroom quizzes and AI coding assessment described above, and more than 9,100 problems judged in 17 languages. About 1,100 people have registered accounts, Bryn Mawr College paid for the pilot subscription through a Digital Bryn Mawr grant, and we ran an AI coding hackathon at the University of Rhode Island.</p>
+                <p>You can race someone to solve the same problem in a live 1v1 match or practice alone on more than 9,100 problems in 17 languages. The site also runs the classroom quizzes and records the AI coding sessions described under Research. About 1,100 people have registered. Bryn Mawr College paid for the pilot subscription through a Digital Bryn Mawr grant, and we ran an AI coding hackathon at the University of Rhode Island.</p>
                 <p>I write much of the code, usually by running several coding agents at once.</p>
             </div>
         </article>
@@ -173,8 +174,7 @@
                 <h3><img class="logo" src="imgs/logos/lockin.webp" width="32" height="32" alt=""><a href="https://lockinsquad.com">Lock In Squad</a></h3>
                 <p class="meta">Founder and sole engineer · 2024 to present</p>
                 <p class="stack">React Native · Swift · Kotlin · Firebase</p>
-                <p>A free app blocker for iPhone and Android. You pick the apps to block and start a focus session, alone or with friends, and ending a session early takes a deliberate hold. About 1,100 accounts.</p>
-                <p>The blocking itself runs in native Swift and Kotlin modules.</p>
+                <p>A free app blocker for iPhone and Android with about 1,100 accounts. You pick the apps that distract you and start a timer, alone or with friends, and they stay blocked until it ends or you hold a button down to quit.</p>
             </div>
         </article>
 
@@ -186,7 +186,7 @@
                 <h3><img class="logo" src="imgs/logos/gamecombiner.webp" width="32" height="32" alt=""><a href="https://gamecombiner.com">Game Combiner</a></h3>
                 <p class="meta">Solo project · 2026</p>
                 <p class="stack">Python · FastAPI · sentence-transformers · Cloud Run</p>
-                <p>Drag two video games together and get a third. Every game in a catalog of about 140,000 from Steam and IGDB has an embedding, and the site searches near the midpoint of the two you combine, with scoring rules that give every player the same result for the same pair. Whoever finds a combination first gets credit for it.</p>
+                <p>Drag two video games together and get a third. The site has an embedding (a list of numbers that describes a game) for each of about 140,000 games from Steam and IGDB, and it looks near the midpoint of the two you picked. Every player gets the same result for the same pair, and the first to find a combination gets credit for it.</p>
             </div>
         </article>
 
@@ -198,47 +198,53 @@
                 <h3><img class="logo" src="imgs/logos/hoop.webp" width="32" height="32" alt=""><a href="https://hoopsatellite.com">HoopSatellite</a></h3>
                 <p class="meta">Solo project · 2024 to present</p>
                 <p class="stack">Python · YOLO · React Native · Supabase</p>
-                <p>A free map of more than 547,000 basketball courts, on iPhone and Android since December 2026. I trained a detector on about 94,000 mapped courts and ran it over aerial photos of the lower 48 states to find courts other maps miss. On Tennessee, held out of training, it scores 0.77 mAP50.</p>
+                <p>A free map of more than 547,000 basketball courts, on iPhone and Android since December 2026. It combines courts already on OpenStreetMap and public park lists with ones I found by running a detector over aerial photos of the lower 48 states. I trained the detector on about 94,000 mapped courts and tested it on Tennessee, which I had kept out of training. It scored 0.77 there on mAP50, a standard accuracy measure for object detection.</p>
             </div>
         </article>
         </div>
 
         <h4>Smaller projects</h4>
         <ul class="plain two-col">
-            <li><strong>CityPulse</strong> (2026). A live incident map built from public police radio: speech-to-text, then an LLM pulls out the incident type, severity, and location. Started at Drexel&rsquo;s Philly Codefest, and its audio pipeline ran in four cities until July 2026.</li>
+            <li><strong>CityPulse</strong> (2026). A live incident map built from public police radio, started at Drexel&rsquo;s Philly Codefest. It transcribed the audio and used an LLM to pull out each incident&rsquo;s type, severity, and location. The audio pipeline ran in four cities until July 2026.</li>
             <li><strong>Spam voicemail reporter.</strong> Sorts my Google Voice voicemails with an LLM and files Do Not Call complaints with the FTC once I&rsquo;ve reviewed them. <a href="https://github.com/EYoung21/SpamCaller-FTC-Report-Automation">Code</a></li>
             <li><strong>Precise Swine &amp; Dine</strong> (2025). Estimates a pig&rsquo;s weight from camera images to within 5 kg on average. Won the Livestock Monitoring track at the AI Foundry for Ag Applications hackathon. <a href="https://github.com/EYoung21/AutomaticWeightEstimationAndFeeding">Code</a></li>
-            <li><strong>Free Throw vs. Fatigue.</strong> Does fatigue lower NBA free-throw accuracy? A statistical look across 24 seasons of scraped game data. <a href="https://github.com/EYoung21/FreeThrowVSFatigue">Code</a></li>
+            <li><strong>Free Throw vs. Fatigue.</strong> A statistical study of whether fatigue lowers free throw accuracy in the NBA, using 24 seasons of scraped game data. <a href="https://github.com/EYoung21/FreeThrowVSFatigue">Code</a></li>
             <li><strong>Swat Swap.</strong> A marketplace for Swarthmore students, which I led for the Swarthmore College Computer Society. <a href="https://github.com/swat-sccs/swat-swap">Code</a></li>
             <li><strong>PredictaCare.</strong> Machine learning for scheduling healthcare appointments, shown at Drexel&rsquo;s Philly Codefest. <a href="https://github.com/EYoung21/Predictacare">Code</a></li>
             <li><strong>Two small games.</strong> <a href="https://github.com/EYoung21/CaveClimber">Cave Climber</a>, a vertical platformer in Godot, and <a href="https://github.com/EYoung21/AStarDefense">A* Defense</a>, a Unity tower defense game whose enemies find their way with A*.</li>
         </ul>
     </section>
 
+    <section id="writing">
+        <h2>Writing</h2>
+        <p class="pub-title"><a href="writing/will-ai-replace-software-engineers.html">Will AI replace software engineers?</a></p>
+        <p class="pub-meta">A short opinion piece, December 2026.</p>
+    </section>
+
     <section id="experience">
         <h2>Experience</h2>
         <ul class="dated">
-            <li><span class="when">2025–now</span><div><strong>AlgoArena</strong>, co-founder and CEO.</div></li>
-            <li><span class="when">2025–2026</span><div><strong>myOrbit</strong> (Calibrr LLC), contract software engineer. Cut client API calls by about 75% by fixing rate-limit handling, and built notification and moderation features on AWS.</div></li>
-            <li><span class="when">2025–2026</span><div><strong>Swarthmore College</strong>, applied machine learning researcher, advised by Gabriel Hope, with USDA ARS, Auburn University, and Harvey Mudd College.</div></li>
+            <li><span class="when">2025 to now</span><div><strong>AlgoArena</strong>, co-founder and CEO.</div></li>
+            <li><span class="when">2025 to 2026</span><div><strong>myOrbit</strong> (Calibrr LLC), contract software engineer. Cut client API calls by about 75% by fixing rate-limit handling, and built notification and moderation features on AWS.</div></li>
+            <li><span class="when">2025 to 2026</span><div><strong>Swarthmore College</strong>, applied machine learning researcher, advised by Gabriel Hope, with USDA ARS, Auburn University, and Harvey Mudd College.</div></li>
             <li><span class="when">2025</span><div><strong>University of Illinois Urbana-Champaign</strong>, NSF REU fellow at the Center for Digital Agriculture. Predicted egg viability from hyperspectral images with 93.8% accuracy by day four.</div></li>
-            <li><span class="when">2024–2025</span><div><strong>Torchman IP</strong>, software engineering intern. Built a pipeline that reads patent office actions with OCR and an LLM, packaged as a Windows app the firm&rsquo;s legal staff run themselves.</div></li>
+            <li><span class="when">2024 to 2025</span><div><strong>Torchman IP</strong>, software engineering intern. Built a pipeline that reads patent office actions with OCR and an LLM, packaged as a Windows app the firm&rsquo;s legal staff run themselves.</div></li>
         </ul>
         <h4>Education</h4>
         <ul class="dated">
-            <li><span class="when">2022–2026</span><div><strong>Swarthmore College</strong>, B.A. in Computer Science. Spring 2025 abroad at DIS Copenhagen.</div></li>
+            <li><span class="when">2022 to 2026</span><div><strong>Swarthmore College</strong>, B.A. in Computer Science. Spring 2025 abroad at DIS Copenhagen.</div></li>
         </ul>
     </section>
 
     <section id="service">
         <h2>Teaching, service, and awards</h2>
         <ul class="dated">
-            <li><span class="when">2023–now</span><div><strong>Savvy Seniors Tech Institute</strong>, a tech help program I started with my brother. One-on-one tech help for adults over 55 and office hours open to more than 300 residents of a retirement community, weekly at first and then during school breaks.</div></li>
+            <li><span class="when">2023 to now</span><div><strong>Savvy Seniors Tech Institute</strong>, a tech help program I started with my brother. One-on-one tech help for adults over 55 and office hours open to more than 300 residents of a retirement community, weekly at first and then during school breaks.</div></li>
             <li><span class="when">2024</span><div><strong>CS student mentor</strong> at Swarthmore for CPSC 31 and CPSC 35.</div></li>
             <li><span class="when">2026</span><div><strong>Medici Project Grant</strong> from the 1517 Fund.</div></li>
             <li><span class="when">2025</span><div><strong>Poster and Science Slam talk</strong> on the egg imaging work at the STEM Career Exploration and Symposium.</div></li>
             <li><span class="when">2024</span><div><strong>ICPC</strong>, competed for Swarthmore, 5th of 11 teams at the Wilkes University site (Division 2).</div></li>
-            <li><span class="when">2023–2026</span><div><strong>Swarthmore Magic: The Gathering Club</strong>, founder and president.</div></li>
+            <li><span class="when">2023 to 2026</span><div><strong>Swarthmore Magic: The Gathering Club</strong>, founder and president.</div></li>
         </ul>
     </section>
 
