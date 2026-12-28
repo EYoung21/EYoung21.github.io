@@ -99,10 +99,9 @@
 
     <section id="research">
         <h2>Research</h2>
-        <p>I stopped knowing what my practice was for in 2024, when I was training for the ICPC regional contest and models began solving the same problems in minutes. My courses mostly treated these tools as something to police, so I learned to use them by trial and error, usually alone. I would like to teach other people to use them well, especially people with no technical training who can now build software that was out of reach for them a few years ago.</p>
-        <p>A test suite grades the final code and says nothing about how it was produced or whether its author understood it. Andy Luu, Michael Wehar, and I <a href="https://doi.org/10.1145/3795860.3846260">proposed a framework</a> that scores a recording of a programming session on how the student breaks down the problem, plans, prompts, checks the model&rsquo;s output, and steers an agent that goes wrong. I wrote much of the editor on AlgoArena that makes those recordings, which we need before we can test whether the framework works.</p>
-        <p>The three of us also wrote <a href="https://doi.org/10.1145/3795860.3846244">a curriculum</a> for building software this way and are expanding it into <a href="https://algoarena.net/textbook">a free textbook</a>.</p>
-        <p>For CS classes, we built a live quiz system similar to Kahoot where students can write code, predict a program&rsquo;s output, work out an algorithm&rsquo;s running time, or draw a data structure. Michael piloted it with seven students in his algorithms course at Bryn Mawr in April 2026. Five of them called it fun and useful for reviewing lectures, and the custom test cases they asked for were in the product within days. We want to evaluate it over a full course next, because seven students are too few to show an effect on learning.</p>
+        <p>In 2024, while I was training for the ICPC regional contest, models began solving the same problems in minutes. My courses mostly treated these tools as something to police, so I learned to use them by trial and error. I would like to teach other people to use them well, especially people with no technical training who can now build their own software.</p>
+        <p>A test suite grades the final code and says nothing about how it was produced or whether its author understood it. Andy Luu, Michael Wehar, and I <a href="https://doi.org/10.1145/3795860.3846260">proposed a framework</a> that scores a recording of a programming session on how the student plans, prompts, checks the model&rsquo;s output, and corrects an agent that goes wrong. I wrote much of the AlgoArena editor that makes those recordings. The three of us also wrote <a href="https://doi.org/10.1145/3795860.3846244">a curriculum</a> for building software this way and are expanding it into <a href="https://algoarena.net/textbook">a free textbook</a>.</p>
+        <p>For CS classes, we built a live quiz system similar to Kahoot where students can write code, predict a program&rsquo;s output, or draw a data structure. Michael piloted it with seven students at Bryn Mawr in April 2026, and five of them called it fun and useful for reviewing lectures. We want to evaluate it over a full course next.</p>
         <p>In a PhD, I would start by having two people grade the same sessions without seeing the framework, then check whether they agree with each other and with its scores. If they do, I would train models to do the grading, which takes too long by hand to use in a real class.</p>
     </section>
 
@@ -180,13 +179,13 @@
 
         <article class="project">
             <a class="project-shot" href="https://gamecombiner.com" tabindex="-1">
-                <img src="imgs/projects/gamecombiner.webp" width="1000" height="525" alt="Game Combiner equation: Skyrim Special Edition plus Half-Life 2 equals BioShock Remastered, with shared tags FPS, Story Rich, Atmospheric, and Horror." loading="lazy" decoding="async">
+                <img src="imgs/projects/gamecombiner.webp" width="1600" height="840" alt="The Game Combiner board with Stardew Valley and Terraria ready to be dragged together, beside a searchable list of popular games." loading="lazy" decoding="async">
             </a>
             <div>
                 <h3><img class="logo" src="imgs/logos/gamecombiner.webp" width="32" height="32" alt=""><a href="https://gamecombiner.com">Game Combiner</a></h3>
                 <p class="meta">Solo project · 2026</p>
                 <p class="stack">Python · FastAPI · sentence-transformers · Cloud Run</p>
-                <p>Drag two video games together and get a third. The site has an embedding (a list of numbers that describes a game) for each of about 140,000 games from Steam and IGDB, and it looks near the midpoint of the two you picked. Every player gets the same result for the same pair, and the first to find a combination gets credit for it.</p>
+                <p>Drag two video games together and get a third. The site has an embedding (a list of numbers that describes a game) for each of more than 150,000 games from Steam and IGDB, and it looks near the midpoint of the two you picked. Every player gets the same result for the same pair, and the first to find a combination gets credit for it.</p>
             </div>
         </article>
 
